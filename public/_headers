@@ -2,7 +2,6 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: no-referrer
-  Cache-Control: public, max-age=0, must-revalidate
 
 # Keep resume and guide links available without indexing the files themselves.
 /assets/guide-dexon.pdf
@@ -31,3 +30,181 @@
   X-Robots-Tag: noindex
 /assets/pdf-senior-zh.pdf
   X-Robots-Tag: noindex
+
+# Immutable by content hash. Reusable numbered assets expire after one day.
+/assets/a000.woff
+  Cache-Control: public, max-age=86400
+/assets/a001.woff
+  Cache-Control: public, max-age=86400
+/assets/a002.woff
+  Cache-Control: public, max-age=86400
+/assets/a003.woff
+  Cache-Control: public, max-age=86400
+/assets/a004.woff
+  Cache-Control: public, max-age=86400
+/assets/a005.png
+  Cache-Control: public, max-age=86400
+/assets/a006.woff
+  Cache-Control: public, max-age=86400
+/assets/a007.woff
+  Cache-Control: public, max-age=86400
+/assets/a008.woff
+  Cache-Control: public, max-age=86400
+/assets/a009.woff
+  Cache-Control: public, max-age=86400
+/assets/a010.woff
+  Cache-Control: public, max-age=86400
+/assets/a011.woff
+  Cache-Control: public, max-age=86400
+/assets/a012.woff
+  Cache-Control: public, max-age=86400
+/assets/a013.woff
+  Cache-Control: public, max-age=86400
+/assets/a014.woff
+  Cache-Control: public, max-age=86400
+/assets/a015.woff
+  Cache-Control: public, max-age=86400
+/assets/a016.woff
+  Cache-Control: public, max-age=86400
+/assets/a017.woff
+  Cache-Control: public, max-age=86400
+/assets/a018.woff
+  Cache-Control: public, max-age=86400
+/assets/a019.woff
+  Cache-Control: public, max-age=86400
+/assets/a020.woff
+  Cache-Control: public, max-age=86400
+/assets/a021.webp
+  Cache-Control: public, max-age=86400
+/assets/a022.webp
+  Cache-Control: public, max-age=86400
+/assets/a023.webp
+  Cache-Control: public, max-age=86400
+/assets/a024.webp
+  Cache-Control: public, max-age=86400
+/assets/a029.svg
+  Cache-Control: public, max-age=86400
+/assets/a030.jpg
+  Cache-Control: public, max-age=86400
+/assets/a031.jpg
+  Cache-Control: public, max-age=86400
+/assets/a032.jpg
+  Cache-Control: public, max-age=86400
+/assets/a033.jpg
+  Cache-Control: public, max-age=86400
+/assets/a034.jpg
+  Cache-Control: public, max-age=86400
+/assets/a035.jpg
+  Cache-Control: public, max-age=86400
+/assets/a036.jpg
+  Cache-Control: public, max-age=86400
+/assets/a037.jpg
+  Cache-Control: public, max-age=86400
+/assets/a038.jpg
+  Cache-Control: public, max-age=86400
+/assets/a039.jpg
+  Cache-Control: public, max-age=86400
+/assets/a040.webp
+  Cache-Control: public, max-age=86400
+/assets/a041.webp
+  Cache-Control: public, max-age=86400
+/assets/a042.webp
+  Cache-Control: public, max-age=86400
+/assets/a043.webp
+  Cache-Control: public, max-age=86400
+/assets/a044.webp
+  Cache-Control: public, max-age=86400
+/assets/a045.webp
+  Cache-Control: public, max-age=86400
+/assets/a046.webp
+  Cache-Control: public, max-age=86400
+/assets/a047.webp
+  Cache-Control: public, max-age=86400
+/assets/a048.webp
+  Cache-Control: public, max-age=86400
+/assets/a049.webp
+  Cache-Control: public, max-age=86400
+/assets/a050.jpg
+  Cache-Control: public, max-age=86400
+/assets/a056.webp
+  Cache-Control: public, max-age=86400
+/assets/a057.webp
+  Cache-Control: public, max-age=86400
+/assets/a058.webp
+  Cache-Control: public, max-age=86400
+/assets/a059.webp
+  Cache-Control: public, max-age=86400
+/assets/a060.webp
+  Cache-Control: public, max-age=86400
+/assets/a061.webp
+  Cache-Control: public, max-age=86400
+/assets/a062.webp
+  Cache-Control: public, max-age=86400
+/assets/a063.webp
+  Cache-Control: public, max-age=86400
+/assets/a064.webp
+  Cache-Control: public, max-age=86400
+/assets/a065.webp
+  Cache-Control: public, max-age=86400
+/assets/a066.webp
+  Cache-Control: public, max-age=86400
+/assets/a067.webp
+  Cache-Control: public, max-age=86400
+/assets/a068.webp
+  Cache-Control: public, max-age=86400
+/assets/a069.webp
+  Cache-Control: public, max-age=86400
+/assets/a070.webp
+  Cache-Control: public, max-age=86400
+/assets/a071.jpg
+  Cache-Control: public, max-age=86400
+/assets/a072.jpg
+  Cache-Control: public, max-age=86400
+/assets/a073.webp
+  Cache-Control: public, max-age=86400
+/assets/a074.webp
+  Cache-Control: public, max-age=86400
+/assets/a075.webp
+  Cache-Control: public, max-age=86400
+/assets/a076.webp
+  Cache-Control: public, max-age=86400
+/assets/a077.webp
+  Cache-Control: public, max-age=86400
+/assets/kore-gu-690052ce.svg
+  Cache-Control: public, max-age=31536000, immutable
+/assets/kore-inter-0-4a91e077.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/kore-inter-1-a422e8cd.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/kore-tc-0-detail-088019b1.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/kore-tc-0-first-d2868e2b.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/kore-tc-0-home-b19aa7f6.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/kore-tc-1-detail-33ca2d25.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/kore-tc-1-first-1c855066.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/kore-tc-1-home-bb4e5dba.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/space-art-0.svg
+  Cache-Control: public, max-age=86400
+/assets/space-art-1.svg
+  Cache-Control: public, max-age=86400
+/assets/space-art-2.svg
+  Cache-Control: public, max-age=86400
+/assets/still-0.svg
+  Cache-Control: public, max-age=86400
+/assets/still-1.svg
+  Cache-Control: public, max-age=86400
+/assets/still-2.svg
+  Cache-Control: public, max-age=86400
+/assets/still-3.svg
+  Cache-Control: public, max-age=86400
+/assets/thumb-048.webp
+  Cache-Control: public, max-age=86400
+/assets/thumb-060.webp
+  Cache-Control: public, max-age=86400
+/assets/thumb-062.webp
+  Cache-Control: public, max-age=86400

@@ -1,0 +1,4 @@
+/* Readable fallback for the legacy document while script.js refreshes it. */
+body:has(nav#site-navigation) { background: #f8f8f5; color: #111; font: 1rem/1.5 system-ui,sans-serif; }
+#site-navigation a { color: inherit; margin-inline-end: 1rem; }
+#main img, #main video, #main svg { max-width: 100%; height: auto; }
