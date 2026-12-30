@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f8f8f5">
+<link rel="icon" href="/assets/wen-favicon.svg" type="image/svg+xml">
+<title>404 · 找不到這一頁 — KORE</title>
+<meta name="robots" content="noindex,follow">
+<script>
+(function(){
+  const url=new URL(location.href)
+  const requested=(url.searchParams.get('lang')||'').toLowerCase()
+  const zh=/^zh(?:-|$)/i
+  let lang=requested==='en'?'en':zh.test(requested)?'zh':''
+  if(!lang && /^\/en(?:\/|$)/i.test(url.pathname)) lang='en'
+  if(!lang && /^\/zh(?:\/|$)/i.test(url.pathname)) lang='zh'
+  if(!lang){
+    try{
+      const chosen=localStorage.getItem('kore.explicit-language')
+      if(chosen==='en'||chosen==='zh') lang=chosen
+    }catch{}
+  }
+  if(!lang) lang=zh.test(navigator.languages?.[0]||navigator.language||'')?'zh':'en'
+  document.documentElement.lang=lang==='zh'?'zh-Hant':'en'
+  document.documentElement.classList.add('js')
+  if(lang==='en')document.title='404 · Page not found — KORE'
+})()
+</script>
+<style>@font-face{font-family:I;src:url(/assets/a000.woff) format('woff')}
+@font-face{font-family:I;font-weight:700;src:url(/assets/a001.woff) format('woff')}
+@font-face{font-family:KoreTC;src:url(/assets/a002.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:KoreTC;src:url(/assets/a003.woff) format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:Cuts;src:url(/assets/a004.woff) format('woff');font-weight:400;font-display:swap}
+*{box-sizing:border-box}
+:root{--paper:#f8f8f5;--ink:#101010;--red:#ff3b18;--p:2.4vw;--h:84px;font:16px/1.3 I,KoreTC,Arial,'PingFang TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+:lang(en){letter-spacing:-.043em}
+body,h1,h2,p{margin:0}
+button,a{font:inherit;letter-spacing:inherit;padding:0;border:0;background:none;cursor:pointer;color:inherit;text-decoration:none;touch-action:manipulation}
+button:hover,a:hover{text-decoration:underline;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible{outline:3px solid #3874fa;outline-offset:3px}
+header,.sign{display:flex;align-items:center}
+header{justify-content:space-between;min-height:var(--h);font-size:clamp(16px,1.18vw,26px)}
+header a,header button{display:flex;align-items:center;min-height:44px}
+.sign svg{width:clamp(80px,6.8vw,144px);margin-right:1.2vw}
+.sign span{font-weight:700}
+.sign:lang(zh-Hant) span{font-family:Cuts,KoreTC,sans-serif;font-weight:400;font-size:clamp(17px,1.31vw,29px)}
+.switch{font-size:.9em;justify-content:center;min-width:44px}
+@media(max-width:740px){
+ :root{--h:65px;--p:4vw}
+ header{font-size:15px}
+ .sign svg{width:17vw;margin-right:3vw}
+ .sign:lang(zh-Hant) span{font-size:15px}
+}
+@media(max-height:520px){:root{--h:52px}}
+
+body{padding:0 var(--p) 5vw}
+.js:lang(en) body .info[lang="zh-Hant"],.js:lang(zh-Hant) body .info[lang="en"],html:not(.js) .switch,[hidden]{display:none}
+main{max-width:1860px;margin:auto}
+.code{margin:clamp(38px,7svh,94px) auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1.85%;width:min(100%,149svh)}
+.code i{background:var(--ink);aspect-ratio:1;display:block;position:relative;clip-path:polygon(23% 0,54% 0,32% 51%,55% 51%,55% 23%,85% 23%,85% 51%,100% 51%,100% 77%,85% 77%,85% 100%,55% 100%,55% 77%,0 77%,0 51%)}
+.code i:nth-child(2){border-radius:50%;clip-path:none;background:var(--red)}
+.code i:nth-child(2):after{content:"";position:absolute;inset:31.25%;border-radius:50%;background:var(--paper)}
+.info{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:3vw;margin:0 auto 3vw;width:min(100%,149svh)}
+h1{font-size:clamp(32px,4.2vw,80px);font-weight:400;line-height:1.13;letter-spacing:-.05em;text-wrap:balance}
+h1:lang(zh-Hant){letter-spacing:-.025em}
+.back{margin-top:1.6em;min-height:44px;font-size:clamp(16px,1.35vw,24px)}
+.back span{padding-right:.3em}
+nav{display:grid;border-bottom:1px solid #999996}
+nav a{display:flex;justify-content:space-between;align-items:center;line-height:1.25;border-top:1px solid #999996;padding:.45em 0;min-height:48px;font-size:clamp(21px,2vw,40px)}
+nav a:hover,nav a:focus-visible{text-decoration:none}
+nav a span{font-size:1.12em;line-height:1}
+nav a:is(:hover,:focus-visible) span{color:var(--red)}
+@media(max-width:740px){
+ .code{margin:clamp(22px,8svh,72px) auto}
+ .info{grid-template-columns:1fr;gap:6vw;margin-bottom:12vw}
+ .info>div{display:flex;align-items:center;justify-content:space-between;gap:6px}
+ h1{font-size:clamp(25px,7.15vw,42px)}
+ .back{margin:0;font-size:15px;white-space:nowrap}
+ nav a{min-height:54px}
+}
+@media(max-height:500px) and (min-width:550px){
+ .code,.info{width:100%;margin:0}
+ main{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;margin-top:6vh}
+ .info{grid-template-columns:1fr;gap:3vh}
+ .info>div{display:flex;align-items:center;justify-content:space-between;gap:5px}
+ .back{margin:0;font-size:14px;white-space:nowrap}
+ h1{font-size:clamp(22px,3vw,38px)}
+ nav a{font-size:18px;min-height:44px}
+}
+</style></head><body>
+<header><a class="sign" aria-label="KORE — 古仲文 · 首頁" href="/?lang=zh"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 280 88">
+<g id="Gu" fill="currentColor" transform="translate(0 0)">
+<rect x="0" y="0" width="20" height="16" id="Gu-01"/>
+<rect x="28" y="0" width="60" height="16" id="Gu-02"/>
+<rect x="0" y="24" width="20" height="16" id="Gu-03"/>
+<rect x="28" y="24" width="60" height="16" id="Gu-04"/>
+<rect x="0" y="48" width="88" height="40" id="Gu-05"/>
+</g>
+<g id="Zhong" fill="currentColor" transform="translate(96 0)">
+<rect x="0" y="0" width="16" height="16" id="Zhong-01"/>
+<rect x="0" y="24" width="16" height="64" id="Zhong-02"/>
+<rect x="24" y="0" width="28" height="16" id="Zhong-03"/>
+<rect x="60" y="0" width="28" height="16" id="Zhong-04"/>
+<rect x="24" y="24" width="28" height="32" id="Zhong-05"/>
+<rect x="60" y="24" width="28" height="32" id="Zhong-06"/>
+<rect x="24" y="64" width="28" height="24" id="Zhong-07"/>
+<rect x="60" y="64" width="28" height="24" id="Zhong-08"/>
+</g>
+<g id="Wen" fill="currentColor" transform="translate(192 0)">
+<rect x="0" y="0" width="40" height="16" id="Wen-01"/>
+<rect x="48" y="0" width="40" height="16" id="Wen-02"/>
+<polygon points="8,24 80,24 44,52" id="Wen-03"/>
+<polygon points="88,28 88,84 52,56" id="Wen-04"/>
+<polygon points="8,88 44,60 80,88" id="Wen-05"/>
+<polygon points="0,28 36,56 0,84" id="Wen-06"/>
+</g>
+</svg><span>古仲文</span></a><button id="switch" class="switch" type="button" aria-label="English" lang="en">EN</button></header>
+<main>
+<div class="code" role="img" aria-label="404"><i></i><i></i><i></i></div>
+<div class="info" lang="zh-Hant">
+<div><h1>找不到這一頁</h1><button class="back" type="button" hidden><span aria-hidden="true">←</span> 回上一頁</button></div>
+<nav aria-label="前往"><a href="/?lang=zh">首頁<span aria-hidden="true">↗</span></a><a href="/?lang=zh#archive">作品選錄<span aria-hidden="true">↗</span></a><a href="/?lang=zh#resume">履歷<span aria-hidden="true">↗</span></a></nav>
+</div><div class="info" lang="en">
+<div><h1>Page not found</h1><button class="back" type="button" hidden><span aria-hidden="true">←</span> Go back</button></div>
+<nav aria-label="Continue to"><a href="/en/?lang=en">Home<span aria-hidden="true">↗</span></a><a href="/en/?lang=en#archive">Selected projects<span aria-hidden="true">↗</span></a><a href="/en/?lang=en#resume">Résumé<span aria-hidden="true">↗</span></a></nav>
+</div>
+</main>
+<script>
+(function(){
+ const html=document.documentElement
+ const link=document.querySelector('.sign')
+ const control=document.querySelector('#switch')
+ function render(en){
+   html.lang=en?'en':'zh-Hant'
+   document.title=en?'404 · Page not found — KORE':'404 · 找不到這一頁 — KORE'
+   link.href=en?'/en/?lang=en':'/?lang=zh'
+   link.setAttribute('aria-label',en?'KORE — Ku Chung Wen · Home':'KORE — 古仲文 · 首頁')
+   link.querySelector('span').textContent=en?'Ku Chung Wen':'古仲文'
+   control.textContent=en?'中':'EN'
+   control.lang=en?'zh-Hant':'en'
+   control.setAttribute('aria-label',en?'繁體中文':'English')
+ }
+ render(html.lang==='en')
+ control.addEventListener('click',()=>{
+   const en=html.lang!=='en'
+   render(en)
+   try{
+     const url=new URL(location.href)
+     url.searchParams.set('lang',en?'en':'zh')
+     history.replaceState(history.state,'',url.href)
+   }catch{}
+ })
+ for(const back of document.querySelectorAll('.back')){
+   back.hidden=history.length<=1
+   back.addEventListener('click',()=>history.back())
+ }
+})()
+</script>
+</body></html>

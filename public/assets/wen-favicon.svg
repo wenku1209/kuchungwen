@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 280 88">
+<g id="Gu" fill="#171717" transform="translate(0 0)">
+<rect x="0" y="0" width="20" height="16" id="Gu-01"/>
+<rect x="28" y="0" width="60" height="16" id="Gu-02"/>
+<rect x="0" y="24" width="20" height="16" id="Gu-03"/>
+<rect x="28" y="24" width="60" height="16" id="Gu-04"/>
+<rect x="0" y="48" width="88" height="40" id="Gu-05"/>
+</g>
+<g id="Zhong" fill="#171717" transform="translate(96 0)">
+<rect x="0" y="0" width="16" height="16" id="Zhong-01"/>
+<rect x="0" y="24" width="16" height="64" id="Zhong-02"/>
+<rect x="24" y="0" width="28" height="16" id="Zhong-03"/>
+<rect x="60" y="0" width="28" height="16" id="Zhong-04"/>
+<rect x="24" y="24" width="28" height="32" id="Zhong-05"/>
+<rect x="60" y="24" width="28" height="32" id="Zhong-06"/>
+<rect x="24" y="64" width="28" height="24" id="Zhong-07"/>
+<rect x="60" y="64" width="28" height="24" id="Zhong-08"/>
+</g>
+<g id="Wen" fill="#171717" transform="translate(192 0)">
+<rect x="0" y="0" width="40" height="16" id="Wen-01"/>
+<rect x="48" y="0" width="40" height="16" id="Wen-02"/>
+<polygon points="8,24 80,24 44,52" id="Wen-03"/>
+<polygon points="88,28 88,84 52,56" id="Wen-04"/>
+<polygon points="8,88 44,60 80,88" id="Wen-05"/>
+<polygon points="0,28 36,56 0,84" id="Wen-06"/>
+</g>
+</svg>

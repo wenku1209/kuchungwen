@@ -1,0 +1,33 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: no-referrer
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Keep resume and guide links available without indexing the files themselves.
+/assets/guide-dexon.pdf
+  X-Robots-Tag: noindex
+/assets/guide-ez.pdf
+  X-Robots-Tag: noindex
+/assets/guide-pg.pdf
+  X-Robots-Tag: noindex
+/assets/pdf-brand-en.pdf
+  X-Robots-Tag: noindex
+/assets/pdf-brand-zh.pdf
+  X-Robots-Tag: noindex
+/assets/pdf-leadership-en.pdf
+  X-Robots-Tag: noindex
+/assets/pdf-leadership-zh.pdf
+  X-Robots-Tag: noindex
+/assets/pdf-operations-en.pdf
+  X-Robots-Tag: noindex
+/assets/pdf-operations-zh.pdf
+  X-Robots-Tag: noindex
+/assets/pdf-product-en.pdf
+  X-Robots-Tag: noindex
+/assets/pdf-product-zh.pdf
+  X-Robots-Tag: noindex
+/assets/pdf-senior-en.pdf
+  X-Robots-Tag: noindex
+/assets/pdf-senior-zh.pdf
+  X-Robots-Tag: noindex
